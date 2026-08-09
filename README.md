@@ -11,7 +11,7 @@ This portfolio website is designed to provide a professional online presence and
 
 The website includes:
 
-👨‍💻 About Me
+#👨‍💻 About Me 
 🎓 Education
 🛠️ Technical Skills
 💼 Projects
@@ -20,7 +20,8 @@ The website includes:
 🔗 GitHub and LinkedIn profiles
 📱 Fully responsive design
 🛠️ Technologies Used
-HTML5 — Website structure
+
+#HTML5 — Website structure
 CSS3 — Styling and responsive design
 JavaScript — Interactive functionality
 Git & GitHub — Version control and project hosting

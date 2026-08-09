@@ -1,29 +1,27 @@
-# Portfolio-Website
-Rahul Kumar Yadav — Personal Portfolio
+# Rahul Kumar Yadav — Portfolio
 
-Welcome to my personal portfolio website! 👋
+Welcome to my personal portfolio website.
 
-I am Rahul Kumar Yadav, a B.Tech Information Technology student and aspiring software/web developer.
-This portfolio showcases my skills, projects, education, experience, and contact information in a clean and responsive web interface.
+I’m Rahul Kumar Yadav, a B.Tech Information Technology student and aspiring software developer. This website showcases my skills, projects, education, and professional journey.
 
-🚀 About the Project
+ Tech Stack
 
-This portfolio website is designed to provide a professional online presence and demonstrate my technical skills through real-world projects.
+* HTML
+* CSS
+* JavaScript
 
-The website includes:
+ Featured
 
-👨‍💻 About Me 
-🎓 Education
-🛠️ Technical Skills
-💼 Projects
-📜 Certifications
-📞 Contact Information
-🔗 GitHub and LinkedIn profiles
-📱 Fully responsive design
-🛠️ Technologies Used
+* Personal Portfolio
+* AI Job Screening Assistant
+* Real-Time Binance Market Data App
 
-HTML5 — Website structure
-CSS3 — Styling and responsive design
-JavaScript — Interactive functionality
-Git & GitHub — Version control and project hosting
-VS Code — Development environment
+ Connect With Me
+
+* GitHub
+* LinkedIn
+* Email
+
+---
+
+**Designed & developed by Rahul Kumar Yadav.**
